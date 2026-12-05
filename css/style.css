@@ -1571,3 +1571,4 @@ body .contacts .c-card{top:128px}
  /* contacts: the wordmark half out of the card */
  body .contacts .c-card{margin-top:-28px}
 }
+@media (max-width:809px){.csp-grid .cs-info{inset:auto!important}}
